@@ -1,0 +1,6 @@
+{
+  "name": "SMP PUPR",
+  "description": "Sistem Monitoring Proyek Jalan, Jembatan, dan Fasilitas Umum Kementerian PUPR",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
